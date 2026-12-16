@@ -44,7 +44,7 @@ def main():
     print("Détecteur de scan de ports démarré. Ctrl+C pour arrêter.")
     print(f"Seuil : {PORT_THRESHOLD} ports différents en {TIME_WINDOW}s\n")
     try:
-        sniff(filter="tcp", prn=analyze_packet, store=False)
+        sniff(iface="enp0s3", filter="tcp", prn=analyze_packet, store=False)
     except KeyboardInterrupt:
         print("\nArrêt du détecteur.")
 
