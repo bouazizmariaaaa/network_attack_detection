@@ -1,4 +1,3 @@
-cat > detection/logger.py <<'EOF'
 from datetime import datetime
 import os
 
