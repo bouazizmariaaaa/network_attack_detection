@@ -1,3 +1,5 @@
 detection.log
 __pycache__/
 *.pcap
+printf 'detection.log\n__pycache__/\ncaptures/test_labo.pcap\n' > .gitignore
+git status
