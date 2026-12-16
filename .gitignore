@@ -1,5 +1,5 @@
 detection.log
 __pycache__/
-*.pcap
+captures/test_labo.pcap
 
 
