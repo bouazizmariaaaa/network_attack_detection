@@ -22,7 +22,7 @@ On utilise deux machines virtuelles sur un réseau privé VirtualBox (192.168.56
 
 ![nmap sans protection](docs/captures_ecran/02_nmap_sans_protection.png)
 
-**La détection :** le script `detection/port_scan_detector.py` surveille les demandes de connexion (paquets SYN). Si une même adresse essaie 15 ports différents en 5 secondes, il lance une alerte. Pendant le scan, il a vu passer 650 ports différents en 5 secondes et a lancé l'alerte.
+**La détection :** le script `detection/port_scan_detector.py` surveille les demandes de connexion (paquets SYN). Si une même adresse essaie 15 ports différents en 5 secondes, il lance une alerte. Pendant le scan, il a vu passer plus de 800 ports différents en 5 secondes et a lancé l'alerte.
 
 *Alerte du détecteur :*
 
