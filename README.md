@@ -30,7 +30,7 @@ On utilise deux machines virtuelles sur un réseau privé VirtualBox (192.168.56
 
 **La protection :** le script `countermeasures/iptables_rules.sh` limite le nombre de nouvelles connexions qu'une même adresse peut avoir : 3 par minute sur SSH et 20 par minute sur les autres ports. Les connexions déjà ouvertes ne sont pas touchées, donc on ne se coupe pas soi-même.
 
-Avec cette règle, le même scan dure entre 80 et 170 secondes selon les essais (nmap adapte sa vitesse), soit 16 à 33 fois plus longtemps. iptables a jeté 1987 paquets. nmap ne reçoit plus de réponses, croit que le réseau perd des paquets et se met à ralentir tout seul. La capture est dans `captures/scan_nmap_protege.pcap`.
+Avec cette règle, le même scan dure entre 80 et 170 secondes selon les essais (nmap adapte sa vitesse), soit 16 à 33 fois plus longtemps. iptables a jeté environ 2000 paquets. nmap ne reçoit plus de réponses, croit que le réseau perd des paquets et se met à ralentir tout seul. La capture est dans `captures/scan_nmap_protege.pcap`.
 
 *iptables et nmap avec protection :*
 
