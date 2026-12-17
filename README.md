@@ -9,6 +9,11 @@ On utilise deux machines virtuelles sur un réseau privé VirtualBox (192.168.56
 - Kali (192.168.56.105) joue l'attaquant, avec nmap et arpspoof.
 - Ubuntu (192.168.56.104) joue la victime. C'est là où tournent des détecteurs en Python (scapy), le pare-feu iptables et tcpdump pour enregistrer le trafic.
 
+*Schéma du labo :*
+
+![Schéma du labo](docs/schema.png)
+
+
 ## 1. Le scan de ports
 
 **L'attaque depuis Kali :** on lance `nmap -sS -p 1-1000 192.168.56.104`. nmap teste les 1000 premiers ports de la victime. Il n'en trouve qu'un ouvert, le port 22 (SSH). Sans protection, le scan dure 5 secondes. La capture est dans `captures/scan_nmap.pcap`.
